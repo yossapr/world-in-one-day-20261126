@@ -31,7 +31,7 @@ h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size
 .t b { color: #1f3557; }
 
 .leads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 8px; }
-.lead .pic { position: relative; height: 112px; border-radius: 3px; overflow: hidden; }
+.lead .pic { position: relative; height: 106px; border-radius: 3px; overflow: hidden; }
 .pic svg { width: 100%; height: 100%; display: block; }
 .pin { position: absolute; left: 6px; top: 6px; width: 22px; height: 22px; border-radius: 50%; background: #c4262e;
   color: #fff; font-weight: 800; font-size: 12.5px; display: flex; align-items: center; justify-content: center;
@@ -50,18 +50,18 @@ h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size
 .meta .dot { color: #999; }
 .sure { margin-left: auto; color: var(--c); border: 1.2px solid var(--c); padding: 0 4px; font-size: 8.5px; border-radius: 2px;
   line-height: 13px; }
-h2 { font-family: Georgia, serif; font-size: 20px; line-height: 1.12; margin-top: 3px; letter-spacing: -.005em; }
-.dek { font-size: 11px; line-height: 1.32; color: #2c2c30; margin-top: 3px; }
-.why { font-size: 10.5px; line-height: 1.3; margin-top: 3px; color: #1c1d21; }
+h2 { font-family: Georgia, serif; font-size: 22px; line-height: 1.1; margin-top: 3px; letter-spacing: -.005em; }
+.dek { font-size: 11.6px; line-height: 1.3; color: #2c2c30; margin-top: 3px; }
+.why { font-size: 11px; line-height: 1.3; margin-top: 3px; color: #1c1d21; }
 .why b { color: #c4262e; font-size: 9.5px; letter-spacing: .05em; margin-right: 3px; }
 .src { font-size: 9.5px; color: #777; margin-top: 2px; }
 
 .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px 10px; margin-top: 8px;
   border-top: 2px solid #1c1d21; padding-top: 7px; }
-.card .pic { position: relative; height: 62px; border-radius: 3px; overflow: hidden; }
-.meta.s { margin-top: 3px; font-size: 8.5px; }
-h3 { font-family: Georgia, serif; font-size: 13px; line-height: 1.14; margin-top: 2px; }
-.dek.s { font-size: 9.5px; line-height: 1.25; margin-top: 2px; color: #444; }
+.card .pic { position: relative; height: 58px; border-radius: 3px; overflow: hidden; }
+.meta.s { margin-top: 3px; font-size: 9px; }
+h3 { font-family: Georgia, serif; font-size: 14.2px; line-height: 1.12; margin-top: 2px; }
+.dek.s { font-size: 10.2px; line-height: 1.22; margin-top: 2px; color: #444; }
 
 .low { display: flex; gap: 14px; margin-top: 8px; border-top: 2px solid #1c1d21; padding-top: 6px; }
 .h { font-size: 10px; font-weight: 800; letter-spacing: .06em; color: #c4262e; margin-bottom: 4px; white-space: nowrap; }
@@ -71,7 +71,7 @@ h3 { font-family: Georgia, serif; font-size: 13px; line-height: 1.14; margin-top
 .brief { flex: 1; min-width: 0; }
 .cols { display: flex; gap: 12px; }
 .cols ul { flex: 1; list-style: none; min-width: 0; }
-li { font-size: 9.6px; line-height: 12.1px; white-space: nowrap; overflow: hidden; color: #2a2a2e; }
+li { font-size: 10.4px; line-height: 13.4px; white-space: nowrap; overflow: hidden; color: #2a2a2e; }
 li .n { display: inline-block; width: 15px; color: #fff; font-size: 8px; font-weight: 800; text-align: center;
   border-radius: 2px; margin-right: 4px; line-height: 11px; }
 li i { color: #888; font-style: normal; }
@@ -80,4 +80,4 @@ li i { color: #888; font-style: normal; }
   background: #fbf3ee; font-size: 9.5px; line-height: 1.3; }
 .check .lab { background: #c4262e; color: #fff; padding: 1px 6px; font-size: 9px; letter-spacing: .06em; white-space: nowrap; }
 .check i { color: #777; font-style: normal; }
-footer { margin-top: auto; padding: 4px 0 5px; font-size: 8.8px; color: #666; text-align: center; border-top: 1px solid #c9bfae; }
+footer { margin-top: auto; padding: 3px 0 4px; font-size: 9.2px; color: #666; text-align: center; border-top: 1px solid #c9bfae; }

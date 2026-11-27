@@ -117,7 +117,6 @@ def page():
   <div class="topbar"><span>THE WORLD IN ONE DAY</span>
     <span>{total} STORIES · {nreg} REGIONS · {nfields} FIELDS · ALL FROM {E.DATE_SHORT}</span></div>
   <h1>{E.DATE_LONG}</h1>
-  <p class="sub">{sub}</p>
   <div class="kpis">{kpis}</div>
   <div class="strip">{strip}</div>
   <div class="tl"><span class="tlh">THE DAY IN UTC</span>{tl}</div>
