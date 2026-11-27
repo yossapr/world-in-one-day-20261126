@@ -109,7 +109,8 @@ def page():
     brief = f'<ul>{"".join(brief_rows[:half])}</ul><ul>{"".join(brief_rows[half:])}</ul>'
     notday = " · ".join(f'{esc(a)} <i>({esc(d)})</i>' for a, d in E.NOT_TODAY)
     notyet = " · ".join(f'{esc(a)} <i>({esc(d)})</i>' for a, d in E.NOT_YET)
-    sub = "Storm grounds Macy's 100th parade &nbsp;·&nbsp; EU budget summit stalls over Ukraine &nbsp;·&nbsp; Gulf war reaches Kuwait"
+    sub = ("A storm grounds Macy's 100th parade, EU leaders deadlock over Ukraine money, "
+           "the Gulf war hits Kuwait and Congo's Ebola cases pass 12,000")
 
     css = (ROOT / "tools" / "style.css").read_text(encoding="utf-8")
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>
@@ -117,6 +118,7 @@ def page():
   <div class="topbar"><span>THE WORLD IN ONE DAY</span>
     <span>{total} STORIES · {nreg} REGIONS · {nfields} FIELDS · ALL FROM {E.DATE_SHORT}</span></div>
   <h1>{E.DATE_LONG}</h1>
+  <p class="sub">{sub}</p>
   <div class="kpis">{kpis}</div>
   <div class="strip">{strip}</div>
   <div class="tl"><span class="tlh">THE DAY IN UTC</span>{tl}</div>
@@ -137,7 +139,7 @@ document.querySelectorAll('h2,h3,.dek,.why,.src,.meta,.chip,.kpi span,.t,.seg,li
   if(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)bad.push((e.className||e.tagName)+':'+e.textContent.trim().slice(0,28)+':'+(e.scrollWidth-e.clientWidth));}});
 const p=document.getElementById('page');
 const out=document.createElement('pre');out.id='qc';
-out.textContent='PAGE_H='+p.scrollHeight+' OVER='+JSON.stringify(bad);
+const ck=document.querySelector('.check').getBoundingClientRect().bottom, ft=document.querySelector('footer').getBoundingClientRect().top;out.textContent='PAGE_H='+p.scrollHeight+' SLACK='+Math.round(ft-ck)+' OVER='+JSON.stringify(bad);
 document.body.appendChild(out);
 </script>
 </body></html>'''

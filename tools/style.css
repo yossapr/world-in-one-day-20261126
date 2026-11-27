@@ -8,10 +8,10 @@ body { font-family: "Segoe UI", Arial, sans-serif; color: #1c1d21; }
   justify-content: space-between; align-items: center; padding: 0 14px; font-size: 10.5px;
   font-weight: 700; letter-spacing: .08em; white-space: nowrap; }
 
-h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 50px; line-height: 1;
-  text-align: center; margin-top: 8px; letter-spacing: -.01em; white-space: nowrap; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 47px; line-height: 1;
+  text-align: center; margin-top: 7px; letter-spacing: -.01em; white-space: nowrap; }
 .sub { text-align: center; font-family: Georgia, serif; font-style: italic; font-size: 14.5px; color: #8e2026;
-  margin-top: 4px; white-space: nowrap; }
+  margin-top: 3px; white-space: nowrap; }
 
 .kpis { display: flex; border-top: 2px solid #1c1d21; border-bottom: 1px solid #c9bfae; margin-top: 7px; }
 .kpi { flex: 1; padding: 4px 8px 4px; border-left: 1px solid #d8cfbf; display: flex; flex-direction: column; }
@@ -58,7 +58,7 @@ h2 { font-family: Georgia, serif; font-size: 22px; line-height: 1.1; margin-top:
 
 .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px 10px; margin-top: 8px;
   border-top: 2px solid #1c1d21; padding-top: 7px; }
-.card .pic { position: relative; height: 58px; border-radius: 3px; overflow: hidden; }
+.card .pic { position: relative; height: 60px; border-radius: 3px; overflow: hidden; }
 .meta.s { margin-top: 3px; font-size: 9px; }
 h3 { font-family: Georgia, serif; font-size: 14.2px; line-height: 1.12; margin-top: 2px; }
 .dek.s { font-size: 10.2px; line-height: 1.22; margin-top: 2px; color: #444; }
