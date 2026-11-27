@@ -134,7 +134,7 @@ def page():
 <script>
 const bad=[];
 document.querySelectorAll('h2,h3,.dek,.why,.src,.meta,.chip,.kpi span,.t,.seg,li,.check span,footer span,.sub,h1,.topbar span').forEach(e=>{{
-  if(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)bad.push(e.className||e.tagName);}});
+  if(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)bad.push((e.className||e.tagName)+':'+e.textContent.trim().slice(0,28)+':'+(e.scrollWidth-e.clientWidth));}});
 const p=document.getElementById('page');
 const out=document.createElement('pre');out.id='qc';
 out.textContent='PAGE_H='+p.scrollHeight+' OVER='+JSON.stringify(bad);

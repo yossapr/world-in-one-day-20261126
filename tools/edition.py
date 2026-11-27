@@ -107,7 +107,7 @@ CARDS = [
 
 # ---------------------------------------------------------------- in brief
 BRIEF = [
-    ("Hong Kong", "Wang Fuk Court fire anniversary (168 dead)", "Euronews", "East Asia", "Society", 22.45, 114.17),
+    ("Hong Kong", "Wang Fuk fire anniversary: 168 died", "Euronews", "East Asia", "Society", 22.45, 114.17),
     ("Beijing", "18+ golf courses shut, 10 in the capital", "AFP", "East Asia", "Politics", 39.9, 116.4),
     ("N. Korea", "Kim shown touring nuclear sites", "Euronews", "East Asia", "Security", 39.03, 125.75),
     ("Ukraine", "Russian missile barrage kills at least 3", "Euronews", "Europe", "Conflict", 50.45, 30.52),
@@ -148,7 +148,7 @@ TIMELINE = [
     ("06:43", "Israel: Abu Nada killed"),
     ("12:14", "IRGC: 2 tankers hit mines"),
     ("13:30", "Macy's start time passes"),
-    ("22:07", "NZ coalition loses majority"),
+    ("22:07", "NZ govt loses majority"),
 ]
 
 # ---------------------------------------------------------------- date check
