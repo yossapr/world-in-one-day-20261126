@@ -326,7 +326,27 @@ def tankers():
     return sea + coast + t1 + splash + t2 + mine
 
 
-SCENES = {f.__name__: f for f in (storm, summit, gulf, ecb, bok, sats, cairo, bangkok, ibiza, ballot,
+def ebola():
+    """A field clinic in eastern Congo: tent with a red cross, a responder in protective gear, the virus."""
+    bg = '<rect width="200" height="84" fill="#e9efe6"/><rect x="0" y="70" width="200" height="14" fill="#9b7d57"/>'
+    hills = '<path d="M0 54 q30 -16 60 -4 q30 -14 64 0 q40 -16 76 2 V72 H0 Z" fill="#6f9a5a"/>'
+    tent = ('<polygon points="96,72 124,30 152,72" fill="#f4f1ea" stroke="#9a9488" stroke-width="1"/>'
+            '<polygon points="124,30 152,72 172,72 146,32" fill="#d9d4c8"/>'
+            '<rect x="118" y="44" width="12" height="4" fill="#c4262e"/><rect x="122" y="40" width="4" height="12" fill="#c4262e"/>'
+            '<polygon points="118,72 124,58 130,72" fill="#5c564c"/>')
+    suit = ('<g transform="translate(72 34)"><rect x="-8" y="8" width="16" height="22" rx="5" fill="#fafafa" stroke="#aaa" stroke-width=".8"/>'
+            '<circle cx="0" cy="3" r="7.5" fill="#fafafa" stroke="#aaa" stroke-width=".8"/>'
+            '<rect x="-5" y="0" width="10" height="5" rx="2" fill="#5aa3d8"/>'
+            '<rect x="-7" y="30" width="5" height="8" fill="#f1c232"/><rect x="2" y="30" width="5" height="8" fill="#f1c232"/>'
+            '<rect x="-13" y="10" width="5" height="14" rx="2" fill="#fafafa" stroke="#aaa" stroke-width=".8"/>'
+            '<rect x="8" y="10" width="5" height="14" rx="2" fill="#fafafa" stroke="#aaa" stroke-width=".8"/>'
+            '<rect x="-10" y="22" width="4" height="4" fill="#2e7d4f"/><rect x="9" y="22" width="4" height="4" fill="#2e7d4f"/></g>')
+    virus = ('<path d="M168 22 q-14 -2 -14 -12 q0 -8 8 -8 q8 0 8 7" stroke="#c4262e" stroke-width="3.2" fill="none" stroke-linecap="round"/>'
+             '<path d="M30 30 q-10 4 -14 -4 q-3 -8 5 -10 q8 -1 8 6 q0 8 -10 12" stroke="#c4262e" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".85"/>')
+    return bg + hills + tent + suit + virus
+
+
+SCENES = {f.__name__: f for f in (storm, summit, gulf, ecb, bok, sats, cairo, bangkok, ebola, ibiza, ballot,
                                    factory, gaza, tankers)}
 
 

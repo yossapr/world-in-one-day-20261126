@@ -73,11 +73,11 @@ CARDS = [
          dek="Prosecutors say his speeding car hit the fuel truck; 26 hurt.",
          chip="31 DEAD", src="AFP · Al Jazeera",
          region="Africa", field="Disasters", lat=30.05, lon=31.2),
-    dict(scene="bangkok", tag="BLAST", place="Bangkok", sure="CONFIRMED",
-         head="Explosion and fire at Bangkok oil facility",
-         dek="Bangchak plant blast injures at least 9, three critically.",
-         chip="9 INJURED", src="AP · Euronews",
-         region="Southeast Asia", field="Disasters", lat=13.7, lon=100.6),
+    dict(scene="ebola", tag="HEALTH", place="Eastern DR Congo", sure="OFFICIAL",
+         head="Congo's Ebola outbreak passes 12,000 cases",
+         dek="5,904 dead; fighting forces some responders to pull out.",
+         chip="12,021 CASES", src="AP · NPR · Euronews",
+         region="Africa", field="Health", lat=0.5, lon=29.5),
     dict(scene="ibiza", tag="SPILL", place="Off Ibiza, Spain", sure="CONFIRMED",
          head="Diesel tanker sinks off Ibiza, one dead",
          dek="16 rescued; Spain launches a pollution response.",
@@ -128,7 +128,7 @@ BRIEF = [
     ("Philadelphia", "Storm cancels its Thanksgiving parade", "WHYY", "North America", "Weather", 39.95, -75.17),
     ("California", "King tides wreck a pier, flood homes", "Euronews", "North America", "Weather", 34.0, -118.5),
     ("NFL", "Bears stun Lions on Thanksgiving", "AFP", "North America", "Sport", 42.34, -83.05),
-    ("Obituary", "Olympic trailblazer Anita DeFrantz dies", "AFP", "North America", "Sport", 34.05, -118.24),
+    ("Bangkok", "Oil-plant blast injures 9, three critically", "AP", "Southeast Asia", "Disasters", 13.7, 100.6),
 ]
 
 # ---------------------------------------------------------------- numbers of the day
@@ -138,7 +138,7 @@ KPIS = [
     ("$49bn", "EU loan for Kyiv on the table"),
     ("3.25%", "Korea's rate after hike"),
     ("1,000,000", "SpaceX satellites cleared"),
-    ("~400", "Bangladesh factories shut"),
+    ("12,021", "Ebola cases in DR Congo"),
 ]
 
 # ---------------------------------------------------------------- the day in UTC (wire timestamps)
