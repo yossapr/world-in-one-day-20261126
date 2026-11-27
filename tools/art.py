@@ -346,7 +346,30 @@ def ebola():
     return bg + hills + tent + suit + virus
 
 
-SCENES = {f.__name__: f for f in (storm, summit, gulf, ecb, bok, sats, cairo, bangkok, ebola, ibiza, ballot,
+def kyiv():
+    """Kyiv at night: missile trails over a shopping centre, drones overhead, smoke and fire."""
+    bg = ('<defs><linearGradient id="kvsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101a33"/>'
+          '<stop offset="1" stop-color="#2d3c5e"/></linearGradient></defs><rect width="200" height="84" fill="url(#kvsky)"/>')
+    trails = ('<path d="M190 2 Q150 14 128 42" stroke="#f3c26b" stroke-width="1.6" fill="none" stroke-dasharray="3 2"/>'
+              '<path d="M200 20 Q170 26 150 44" stroke="#f3c26b" stroke-width="1.2" fill="none" stroke-dasharray="3 2" opacity=".7"/>')
+    drones = "".join(f'<g transform="translate({x} {y})"><path d="M0 0 l-8 -3 l2 3 l-2 3 z" fill="#c9d3e6"/></g>'
+                     for x, y in ((40, 14), (62, 8), (84, 18)))
+    city = ('<rect x="0" y="52" width="26" height="32" fill="#1a2238"/><rect x="28" y="44" width="20" height="40" fill="#1f2944"/>'
+            '<rect x="160" y="48" width="18" height="36" fill="#1f2944"/><rect x="180" y="40" width="20" height="44" fill="#1a2238"/>'
+            + _windows(2, 56, 22, 26, 3, 4, 30, 21) + _windows(30, 48, 16, 34, 2, 5, 30, 23)
+            + _windows(162, 52, 14, 30, 2, 4, 30, 25) + _windows(182, 44, 16, 38, 2, 5, 30, 27))
+    # shopping centre: low wide block with a glass front, hit at the right end
+    mall = ('<rect x="60" y="54" width="94" height="30" fill="#4a5470"/><rect x="60" y="54" width="94" height="5" fill="#363e55"/>'
+            + "".join(f'<rect x="{64 + i * 12}" y="62" width="9" height="14" fill="#7fa3c9" opacity=".75"/>' for i in range(7))
+            + '<polygon points="128,54 154,54 154,84 140,84 136,64" fill="#2a2a30"/>')
+    fire = ('<path d="M128 56 q4 -16 12 -20 q-1 8 5 10 q4 -12 0 -18 q14 8 10 28 z" fill="#f0701f"/>'
+            '<path d="M134 56 q3 -8 7 -10 q0 5 4 6 z" fill="#ffd34d"/>'
+            '<path d="M138 34 q-6 -16 8 -24 q14 -6 24 4" fill="#5d5a62" opacity=".7"/>')
+    ground = '<rect x="0" y="82" width="200" height="2" fill="#0c1222"/>'
+    return bg + trails + drones + city + mall + fire + ground
+
+
+SCENES = {f.__name__: f for f in (storm, summit, gulf, ecb, bok, sats, cairo, bangkok, ebola, ibiza, kyiv, ballot,
                                    factory, gaza, tankers)}
 
 

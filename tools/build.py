@@ -117,15 +117,14 @@ def page():
 <div id="page">
   <div class="topbar"><span>THE WORLD IN ONE DAY</span>
     <span>{total} STORIES · {nreg} REGIONS · {nfields} FIELDS · ALL FROM {E.DATE_SHORT}</span></div>
-  <h1>{E.DATE_LONG}</h1>
+  <h1>{E.DATE_LONG.split(" ", 1)[0]} <span class="red">{E.DATE_LONG.split(" ", 1)[1]}</span></h1>
   <p class="sub">{sub}</p>
   <div class="kpis">{kpis}</div>
   <div class="strip">{strip}</div>
-  <div class="tl"><span class="tlh">THE DAY IN UTC</span>{tl}</div>
   <section class="leads">{leads}</section>
   <section class="cards">{cards}</section>
   <section class="low">
-    <div class="map"><div class="h">WHERE IT HAPPENED <span>pins = pictures 1–{len(E.LEADS) + len(E.CARDS)} · dots = briefs</span></div>{map_svg(344, 150)}</div>
+    <div class="map"><div class="h">WHERE IT HAPPENED <span>pins = pictures 1–{len(E.LEADS) + len(E.CARDS)} · dots = briefs</span></div>{map_svg(344, 112)}<div class="tl"><span class="tlh">THE DAY IN UTC</span>{tl}</div></div>
     <div class="brief"><div class="h">ALSO ON 26 NOVEMBER · {len(E.BRIEF)} MORE DATED STORIES</div><div class="cols">{brief}</div></div>
   </section>
   <section class="check"><b class="lab">DATE CHECK</b>
